@@ -1,0 +1,99 @@
+body {
+  background: #f8f9fa; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-div {
+ padding: 20px;
+}
+.title-cards{
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 200px;
+}
+
+.custom-btn{
+ background: none;
+   border: none;
+  color: black;
+  font-size: 1.2rem; 
+  cursor: pointer;
+  outline: none;
+}
+.custom-btn:focus{
+   outline: none;
+  box-shadow: none;
+}
+.custom-btn:hover {
+  background: none;
+   color: #007bff;
+}
+
+.card {
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+.text-pink {
+  color: #e1306c;
+}
+
+.text-pink:hover {
+  color: #c91f5a;
+}
+
+.title-cards {
+  background-color: #f9fafb; 
+  color: #333; 
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 960px;
+  margin: 1rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.08);
+}
+
+.title-cards p {
+  margin-bottom: 1.5rem;
+  color: #555; 
+}
+
+.title-cards .grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 640px) {
+  .title-cards .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+

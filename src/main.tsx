@@ -1,0 +1,46 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import Dashboard from "./Components/Layout/Pages/Dashboard/Dashboard.tsx";
+import LayOut from "./Components/Layout/LayOut.tsx";
+import Contact from "./Components/Layout/Pages/Contact/Contact.tsx";
+import Gallery from "./Components/Layout/Pages/Images/Gallery.tsx";
+import ToDoList from "./Components/Layout/Pages/To Do/ToDoList.tsx";
+import Calendar from "./Components/Layout/Pages/Calendar/Calc.tsx";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <LayOut />,
+    children: [
+      {
+        path: "/dashboard",
+        element: <Dashboard />,
+      },
+      {
+        path: "/contacts",
+        element: <Contact />,
+      },
+      
+      {
+        path: "/Gallery",
+        element: <Gallery />,
+      },
+      {
+        path: "/ToDoList",
+        element: <ToDoList />,
+      },
+      {
+        path: "/Calendar",
+        element: <Calendar />,
+      },
+    ],
+  },
+]);
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <RouterProvider router={router} />
+  </StrictMode>
+);
