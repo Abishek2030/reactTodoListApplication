@@ -8,6 +8,8 @@ import Contact from "./Components/Layout/Pages/Contact/Contact.tsx";
 import Gallery from "./Components/Layout/Pages/Images/Gallery.tsx";
 import ToDoList from "./Components/Layout/Pages/To Do/ToDoList.tsx";
 import Calendar from "./Components/Layout/Pages/Calendar/Calc.tsx";
+// import "./components/Layout/Pages/Contact/Contact.css";
+// import "bootstrap/dist/css/bootstrap.min.css";
 
 const router = createBrowserRouter([
   {
@@ -22,7 +24,7 @@ const router = createBrowserRouter([
         path: "/contacts",
         element: <Contact />,
       },
-      
+
       {
         path: "/Gallery",
         element: <Gallery />,

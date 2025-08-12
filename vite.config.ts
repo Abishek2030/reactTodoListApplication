@@ -12,6 +12,9 @@ export default defineConfig({
       filename: 'remoteEntry.js',
       exposes: {
         './Calendar': './src/Components/Layout/Pages/Calendar/Calc.tsx',
+         './Contact':'./src/Components/Layout/Pages/Contact/Contact.tsx',
+         './ToDoList': './src/Components/Layout/Pages/To Do/ToDoList.tsx',
+         './Gallery':'./src/Components/Layout/Pages/Images/Gallery.tsx',
       },
       shared: ['react', 'react-dom'],
     
@@ -24,6 +27,6 @@ export default defineConfig({
     modulePreload: false,
     target: 'esnext',
     minify: false,
-    cssCodeSplit: false,
+    cssCodeSplit: true,
   },
 })

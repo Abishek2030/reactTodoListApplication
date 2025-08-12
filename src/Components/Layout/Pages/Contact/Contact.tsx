@@ -80,7 +80,7 @@ function Contact() {
   return (
     <div>
       <div
-        className="d-flex justify-content-center align-items-center min-vh-100 bg-light mt-n5 main-div"
+        className="d-flex justify-content-center align-items-center bg-light mt-n5 main-div"
         style={{ gap: 20 }}
       >
         <button className="btn custom-btn" onClick={handlePrev}>
@@ -111,7 +111,10 @@ function Contact() {
                 >
                   <i className="fab fa-twitter"></i>
                 </a>
-                <a href="https://support.google.com/mail/answer/56256?hl=en" className="text-danger">
+                <a
+                  href="https://support.google.com/mail/answer/56256?hl=en"
+                  className="text-danger"
+                >
                   <i className="fas fa-envelope"></i>
                 </a>
                 <a
@@ -133,7 +136,10 @@ function Contact() {
       <div className="title-cards">
         <p className="mb-3 text-gray-500 dark:text-gray-400">
           Track work across the enterprise through an open,
-          <a href="https://mavens-i.com/" target="_blank"> Mavens I </a>
+          <a href="https://mavens-i.com/" target="_blank">
+            {" "}
+            Mavens I{" "}
+          </a>
           collaborative platform. Link issues across Jira and ingest data from
           other software development tools, so your IT support and operations
           teams have richer contextual information to rapidly respond to
