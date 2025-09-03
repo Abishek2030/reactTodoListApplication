@@ -11,9 +11,9 @@ export default defineConfig({
       name: 'remote-app',
       filename: 'remoteEntry.js',
       exposes: {
-        './Calendar': './src/Components/Layout/Pages/Calendar/Calc.tsx',
+        './Calendar': './src/Components/Layout/Pages/Calendar/Calendar.tsx',
          './Contact':'./src/Components/Layout/Pages/Contact/Contact.tsx',
-         './ToDoList': './src/Components/Layout/Pages/To Do/ToDoList.tsx',
+         './ToDoList': './src/Components/Layout/Pages/ToDo/ToDoList.tsx',
          './Gallery':'./src/Components/Layout/Pages/Images/Gallery.tsx',
       },
       shared: ['react', 'react-dom'],

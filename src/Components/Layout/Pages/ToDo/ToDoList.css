@@ -1,0 +1,157 @@
+/* Container */
+.todo-app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card */
+.todo-card {
+  background: #ffffff;
+  width: 650px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.todo-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Header */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.task-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.task-header .btn {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Table-like header */
+.todo-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 50px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #475569;
+  padding: 10px 12px;
+  border-bottom: 2px solid #e2e8f0;
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+/* Each row */
+.todo-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 50px;
+  align-items: center;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 10px;
+  background: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.todo-item:hover {
+  background: #f1f5f9;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Completed Task */
+.todo-item.done {
+  text-decoration: line-through;
+  color: #9ca3af;
+  background: #f3f4f6;
+}
+
+/* Checkbox + Task text */
+.todo-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.todo-text span {
+  font-size: 15px;
+  color: #1f2937;
+}
+
+/* Priority labels */
+.priority {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.priority.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.priority.med {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.priority.low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+  color: #dc2626;
+}
+
+/* Pagination */
+.pagination-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 18px;
+  gap: 10px;
+}
+
+.page-indicator {
+  font-size: 14px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.pre-btn {
+  border-radius: 50%;
+  padding: 8px 12px;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.pre-btn:hover {
+  background: #e2e8f0;
+}
